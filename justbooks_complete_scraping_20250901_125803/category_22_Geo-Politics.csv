@@ -1,0 +1,2 @@
+timestamp,source,title,author,book_id,rating,description,language,category_id,category_name,stock,times_rented,avg_reading_time,image_url,wishlist_available,primus,city_stock_info
+2025-09-01T13:02:39.850988,justbooks_api,ALGEBRA OF INFINITE JUSTICE,ARUNDHATI ROY,7725,0.0,,English,22,Geo-Politics,1,0,0,https://s3.ap-south-1.amazonaws.com/assets.jbclc.com/images/titles/7725.jpg,False,False,{'26': 1}

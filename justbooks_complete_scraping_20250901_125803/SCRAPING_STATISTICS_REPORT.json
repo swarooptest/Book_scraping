@@ -1,0 +1,221 @@
+{
+  "scraping_completed": "2025-09-01T13:04:07.587638",
+  "total_books": 25281,
+  "total_categories": 34,
+  "category_breakdown": {
+    "General": 665,
+    "Classics": 254,
+    "Romance": 1618,
+    "Science": 300,
+    "Mystery and Thrillers": 1431,
+    "Humor": 166,
+    "Business and Management": 1122,
+    "Business and Marketing": 1,
+    "Travel": 144,
+    "Parenting and Child Care": 82,
+    "Spirituality": 671,
+    "Health and Fitness": 254,
+    "Cookery": 248,
+    "(Auto)Biography": 517,
+    "Arts and Crafts": 16,
+    "History": 323,
+    "Sports": 46,
+    "Trade, Investment, Finance": 1,
+    "SelfHelp": 790,
+    "Geo-Politics": 1,
+    "Indian Writing": 85,
+    "Hindi": 5,
+    "Tamil": 78,
+    "Kannada": 372,
+    "Telugu": 58,
+    "Malayalam": 1,
+    "Marathi": 2,
+    "Teens": 1324,
+    "Pre-teens": 1741,
+    "Kids": 4265,
+    "Toddlers": 121,
+    "Comics": 679,
+    "Popular Science": 109,
+    "Reference": 317
+  },
+  "language_breakdown": {
+    "English": 20729,
+    "Kannada": 2405,
+    "Tamil": 746,
+    "Telugu": 341,
+    "Malayalam": 161,
+    "Marathi": 60,
+    "null": 169,
+    "Hindi": 153,
+    "Bengali": 5,
+    "Urdu": 2,
+    "HINDI": 16,
+    "Spanish": 1,
+    "Gujarati": 1,
+    "KANNADA": 361,
+    "Norwegian": 1,
+    "TAMIL": 80,
+    "German": 1,
+    "TELUGU": 36,
+    "MARATHI": 2,
+    "Award Pub.": 2,
+    "English,Telugu": 2,
+    "English,Kannada": 2,
+    "English,Tamil": 3,
+    "No Language": 1,
+    "English,Hindi": 1
+  },
+  "top_authors": {
+    "UNKNOWN": 1243,
+    "PATRICK ROTHFUSS": 716,
+    "R L STINE": 247,
+    "PATRICIA CRONIN MARCELLO": 231,
+    "ENID BLYTON": 229,
+    "AGATHA CHRISTIE": 157,
+    "NORA ROBERTS": 137,
+    "CAROLYN KEENE": 125,
+    "RUSKIN BOND": 124,
+    "ELISABETTA DAMI": 118,
+    "DANIELLE STEEL": 111,
+    "SAI SUTE": 108,
+    "ERLE STANLEY GARDNER": 98,
+    "TULLEECHO INC": 89,
+    "YANDAMOORI VEER": 78,
+    "JD ROBB": 78,
+    "JAMES HADLEY CHASE": 75,
+    "NITA MEHTA": 71,
+    "THA RA SU": 70,
+    "JAMES PATTERSON": 69
+  },
+  "rating_stats": {
+    "average_rating": 4.330231307154384,
+    "total_rated_books": 5577,
+    "highest_rated_count": 2692
+  },
+  "rental_stats": {
+    "total_rentals": 1276041,
+    "average_rentals_per_book": 50.47430876943159
+  },
+  "most_popular_books": [
+    {
+      "title": "TINKLE SINGLE DIGEST",
+      "author": "PATRICK ROTHFUSS",
+      "times_rented": 13606,
+      "category": "Comics"
+    },
+    {
+      "title": "TINKLE DOUBLE DIGEST",
+      "author": "PATRICK ROTHFUSS",
+      "times_rented": 10125,
+      "category": "Comics"
+    },
+    {
+      "title": "DOUBLE DOWN (DIARY OF A WIMPY KID BOOK 11)",
+      "author": "JEFF KINNEY",
+      "times_rented": 5104,
+      "category": "Pre-teens"
+    },
+    {
+      "title": "ARCHIE'S DOUBLE DIGEST",
+      "author": "PATRICK ROTHFUSS",
+      "times_rented": 4342,
+      "category": "Comics"
+    },
+    {
+      "title": "DIARY OF A WIMPY KID 10: THE OLD SCHOOL",
+      "author": "JEFF KINNEY",
+      "times_rented": 4241,
+      "category": "Pre-teens"
+    },
+    {
+      "title": "ARCHIES SINGLE DIGEST",
+      "author": "PATRICK ROTHFUSS",
+      "times_rented": 3287,
+      "category": "Comics"
+    },
+    {
+      "title": "DIARY OF A WIMPY KID : HARD LUCK(BOOK 8)",
+      "author": "JEFF KINNEY",
+      "times_rented": 3120,
+      "category": "Pre-teens"
+    },
+    {
+      "title": "DIARY OF A WIMPY KID: THE GETAWAY (BOOK 12)",
+      "author": "JEFF KINNEY",
+      "times_rented": 2919,
+      "category": "Teens"
+    },
+    {
+      "title": "THE VOLCANO OF FIRE : THE FIFTH ADVENTURE IN THE KINGDOM OF FANTASY",
+      "author": "ELISABETTA DAMI",
+      "times_rented": 2639,
+      "category": "Kids"
+    },
+    {
+      "title": "HARRY POTTER AND THE PRISONER OF AZKABAN",
+      "author": "JK ROLLING",
+      "times_rented": 2614,
+      "category": "Teens"
+    },
+    {
+      "title": "DIARY OF A WIMPY KID (3) : THE LAST STRAW",
+      "author": "JEFF KINNEY",
+      "times_rented": 2559,
+      "category": "Pre-teens"
+    },
+    {
+      "title": "DIARY OF A WIMPY KID (3) : THE LAST STRAW",
+      "author": "JEFF KINNEY",
+      "times_rented": 2559,
+      "category": "Pre-teens"
+    },
+    {
+      "title": "GERONIMO STILTON THE HUNT FOR THE GOLDEN BOOK",
+      "author": "ELISABETTA DAMI",
+      "times_rented": 2484,
+      "category": "Kids"
+    },
+    {
+      "title": "DIARY OF A WIMPY KID (2) : RODRICK RULES",
+      "author": "JEFF KINNEY",
+      "times_rented": 2369,
+      "category": "Pre-teens"
+    },
+    {
+      "title": "THE FOURTH JOURNEY THROUGH TIME - LOST IN TIME",
+      "author": "GERONIMO STILTON",
+      "times_rented": 2362,
+      "category": "Pre-teens"
+    },
+    {
+      "title": "ONE INDIAN GIRL",
+      "author": "CHETAN BHAGAT",
+      "times_rented": 2323,
+      "category": "Indian Writing"
+    },
+    {
+      "title": "THE QUEST FOR PARADISE - BOOK 2",
+      "author": "ELISABETTA DAMI",
+      "times_rented": 2321,
+      "category": "Kids"
+    },
+    {
+      "title": "THE QUEST FOR PARADISE - BOOK 2",
+      "author": "ELISABETTA DAMI",
+      "times_rented": 2321,
+      "category": "Kids"
+    },
+    {
+      "title": "PERCY JACKSON (3) : THE TITAN'S CURSE",
+      "author": "RICK RIORDAN",
+      "times_rented": 2315,
+      "category": "Teens"
+    },
+    {
+      "title": "HARRY POTTER AND THE HALF-BLOOD PRINCE (ENGLISH)",
+      "author": "JK ROLLING",
+      "times_rented": 2256,
+      "category": "Teens"
+    }
+  ]
+}

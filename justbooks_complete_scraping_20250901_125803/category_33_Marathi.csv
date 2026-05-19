@@ -1,0 +1,3 @@
+timestamp,source,title,author,book_id,rating,description,language,category_id,category_name,stock,times_rented,avg_reading_time,image_url,wishlist_available,primus,city_stock_info
+2025-09-01T13:03:06.571021,justbooks_api,JHUNJ KAUNTI,TULLEECHO INC,136617,0.0,,MARATHI,33,Marathi,1,12,53,,False,False,{'26': 1}
+2025-09-01T13:03:06.571021,justbooks_api,PALANYATALE PAY THORANCHE LAHANAPANA,TULLEECHO INC,137317,0.0,,MARATHI,33,Marathi,1,1,34,,False,False,{'26': 1}

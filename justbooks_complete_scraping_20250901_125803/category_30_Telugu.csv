@@ -1,0 +1,59 @@
+timestamp,source,title,author,book_id,rating,description,language,category_id,category_name,stock,times_rented,avg_reading_time,image_url,wishlist_available,primus,city_stock_info
+2025-09-01T13:03:00.437601,justbooks_api,MI AROGYAM MI CHETULANA,PATRICIA CRONIN MARCELLO,144805,0.0,,Telugu,30,Telugu,1,2,4,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,RAKTHA SINDOORAM,YANDAMOORI VEER,22451,0.0,,TELUGU,30,Telugu,1,12,60,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,CHENGALA POODANDA,YANDAMOORI VEER,22575,0.0,,TELUGU,30,Telugu,1,4,12,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,LADIES HOSTEL,YANDAMOORI VEER,9843,0.0,,TELUGU,30,Telugu,2,10,26,,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,THILAK KATHALU,TULLEECHO INC,45028,0.0,,Telugu,30,Telugu,3,8,18,,False,False,{'26': 3}
+2025-09-01T13:03:00.437601,justbooks_api,SAAMA VEDA SAMHITA,DASHARATHI RANGACHARYA,21897,0.0,,Telugu,30,Telugu,1,1,38,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,MAHABHARATHAM VOL-7,PILAKA GANAPATI SHASTRI,22005,0.0,,Telugu,30,Telugu,1,0,0,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,DABBU   MINUS DABBU,TULLEECHO INC,22185,0.0,,TELUGU,30,Telugu,1,8,22,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,NRI KATHALU- MARO AARU AMERICA KATHALU,PATRICIA CRONIN MARCELLO,144911,0.0,"A compelling account of journalistic malpractice on a grand scale. Those called out in this book should not be allowed to forget what they did.  -Brit Hume, senior political analyst, Fox News   Sarah Palin spent more than a decade making her town and her state better-she slashed government spending and corruption and encouraged economic growth. In 2008, she took to the national stage to bring her successful vision to the entire country. America quickly embraced her message, and Palin became the hottest rising star the country had seen in years.  Palin was a strong and popular conservative with traditional values- work, family, and religion-and Washington Democrats and their allies in the so-called mainstream media decided she had to be destroyed. These elite liberals attacked everything from Palins clothing to her parenting style to her church.  They spread one malicious and untrue rumor after another. The media also treated Palin with such insulting condescension that it frequently lapsed into mockery. Palin was routinely ridiculed and vilified-and so was her family.  Continetti shows that the liberal media did succeed in one way: they were able to give the election to Barack Obama.",Telugu,30,Telugu,1,2,20,https://images-eu.ssl-images-amazon.com/images/I/51VwUvAcYjL._SL160_.jpg,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,PRAJALA MANISHI,SWAMY VA,85686,0.0,,TELUGU,30,Telugu,1,1,6,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,OBAMA,GUDIPATI,85617,0.0,,Telugu,30,Telugu,2,0,0,,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,AESOPU KATHALU,P SHANTHARAM,85592,0.0,,Telugu,30,Telugu,1,3,3,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,CHINNA BALASIKSHA,GAJUNU SATHYANARAYANA,85695,0.0,,TELUGU,30,Telugu,1,4,30,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,VENNELO AADAPILLA,YANDAMOORI VEER,85661,0.0,,TELUGU,30,Telugu,1,9,30,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,ADIVI BAPI RAJU RACHANALU,NARAYANA RAO,85644,0.0,,Telugu,30,Telugu,2,0,0,,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,NEEVE PRAPANCHAM,TULLEECHO INC,45043,0.0,,TELUGU,30,Telugu,1,0,0,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,MONEY PURSE -12,VR PRASAD,612769,0.0,,Telugu,30,Telugu,1,1,248,https://s3.ap-south-1.amazonaws.com/assets.jbclc.com/images/titles/612769.jpg,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,RAKTHA SINDURAM,YANDAMOORI VEER,614629,0.0,,Telugu,30,Telugu,1,0,0,https://s3.ap-south-1.amazonaws.com/assets.jbclc.com/images/titles/614629.jpg,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,IDLY - VADA - AKASAM,YANDAMOORI VERENDRANATH,614625,0.0,,Telugu,30,Telugu,1,0,0,https://s3.ap-south-1.amazonaws.com/assets.jbclc.com/images/titles/614625.jpg,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,AMMA CHEPPINA KATHALU,BAMMIDI SAROJINI,22525,0.0,,TELUGU,30,Telugu,1,0,0,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,KEERTHI KEREETALU,YADDANAPUDI SULOCHANARANI,22197,0.0,,TELUGU,30,Telugu,1,8,33,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,CHE GUEVARA,KATHYAYANI,85588,0.0,,Telugu,30,Telugu,1,2,20,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,CHEERALA CHENCHU LAKSHMI,BHAMIDIPATI SOMAYAJI,85667,0.0,,TELUGU,30,Telugu,1,4,12,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,PANKU DEELU,KV RAO,85672,0.0,,TELUGU,30,Telugu,1,7,15,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,DR. RAVURI BHARADWAJA SAAHITYAM VOL-2 KAADAMBARI,TULLEECHO INC,85681,0.0,,Telugu,30,Telugu,2,0,0,,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,BOMMALU CHEPPINA KATHALU,SIVARAMAKRISHNA RAO,85720,0.0,,TELUGU,30,Telugu,1,9,19,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,MANASA RELAX PLEASE,SWAMI SUKHABODHANANDA,85727,0.0,,Telugu,30,Telugu,3,3,58,,False,False,{'26': 3}
+2025-09-01T13:03:00.437601,justbooks_api,SWARNA KHADGAM-2,MADHUBABU,144889,0.0,Ami Vivekananda Bolchhi,TELUGU,30,Telugu,1,3,5,https://images-eu.ssl-images-amazon.com/images/I/51BqGYJ1MVL._SL160_.jpg,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,GANAPATHI,PATRICIA CRONIN MARCELLO,144492,0.0,Kamar Dard Karan Or Bachav,TELUGU,30,Telugu,2,5,13,https://images-eu.ssl-images-amazon.com/images/I/31haoW%2BdGHL._SL160_.jpg,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,SAVITHRI,PALLAVI,85620,0.0,,TELUGU,30,Telugu,1,18,12,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,PEDU TARALU,ALEX HALEY,85622,0.0,,Telugu,30,Telugu,2,1,16,,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,AMAKI AADIWARAM LEEDA,RANGANAYAKAMMA,85621,0.0,,TELUGU,30,Telugu,1,10,23,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,PANTULAMMA,MADIREDDY SULOCHANA,85677,0.0,,TELUGU,30,Telugu,2,13,9,,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,MAA PASALAPUDI KATALU,VAMSHI,85567,0.0,,TELUGU,30,Telugu,1,5,175,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,SECRETARY,YADDANAPUDI SULOCHANARANI,85701,0.0,,Telugu,30,Telugu,1,16,16,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,GERMAN JANAPADA KATHALU,SRINIVAS REDDY P,85583,0.0,,TELUGU,30,Telugu,2,1,25,,False,False,{'26': 2}
+2025-09-01T13:03:00.437601,justbooks_api,AESOPU KATHALU -2,P SHANTHARAM,143592,0.0,,Telugu,30,Telugu,1,1,20,,False,False,{'26': 1}
+2025-09-01T13:03:00.437601,justbooks_api,SAPIENS: A BRIEF HISTORY OF MANKIND (TELUGU),YN HARARI,623909,0.0,,Telugu,30,Telugu,1,0,0,null,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,MIND RELAX PLEASE,SWAMI SUKHABODHANANDA,85752,0.0,,Telugu,30,Telugu,1,3,11,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,MANA JEEVITHALU,J KRISHNA MURTHI,85712,0.0,,TELUGU,30,Telugu,1,1,17,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,HINDUVULA PANDAGALU,SP REDDY,85714,0.0,,TELUGU,30,Telugu,2,1,502,,False,False,{'26': 2}
+2025-09-01T13:03:00.438596,justbooks_api,HAASYA JYOTHI,RAMANA,85744,0.0,,TELUGU,30,Telugu,1,9,13,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,MALAPALLI,UNNAVA LAKSHMINARAYANA,85748,0.0,,TELUGU,30,Telugu,2,4,18,,False,False,{'26': 2}
+2025-09-01T13:03:00.438596,justbooks_api,SAMSARA RATHAM,YADDANAPUDI SULOCHANARANI,22349,0.0,,TELUGU,30,Telugu,1,8,16,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,RAJASHEKHARA CHARITRAMU,KANDUKURA VEERESALINGAM,85669,0.0,,TELUGU,30,Telugu,2,2,37,,False,False,{'26': 2}
+2025-09-01T13:03:00.438596,justbooks_api,CHIVARAKU MIGILEDE,BUCHI BABU,85649,0.0,,TELUGU,30,Telugu,2,8,37,,False,False,{'26': 2}
+2025-09-01T13:03:00.438596,justbooks_api,VADLAGINJALU,PADA SUBRAMANYASHASTRI,85654,0.0,,TELUGU,30,Telugu,1,15,38,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,PREMA LEKALU,YADDANAPUDI SULOCHANARANI,85586,0.0,,TELUGU,30,Telugu,1,14,32,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,TELUGU NAAMATALU,PATRICIA CRONIN MARCELLO,145643,4.6,,Telugu,30,Telugu,1,1,15,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,BUCHIBABU KATHALU,BUCHI BABU,145648,4.6,"Join J. M. Coetzee and Thomas Keneally in rediscovering Nobel Laureate Patrick WhiteHurtle Duffield, a painter, coldly dissects the weaknesses of any and all who enter his circle. His sisters deformity, a grocers moonlight indiscretion, the passionate illusions of the women who love him-all are used as fodder for his art. It is only when Hurtle meets an egocentric adolescent whom he sees as his spiritual child does he experience a deeper, more treacherous emotion in this tour de force of sexual and psychological menace that sheds brutally honest light on the creative experience.For more than seventy years, Penguin has been the leading publisher of classic literature in the English-speaking world. With more than 1,700ï¿½ï¿½titles, Penguin Classics represents a global bookshelf of the best works throughout history and across genres and disciplines. Readers trust theï¿½ï¿½series to provide authoritative texts enhanced by introductions and notes by distinguished scholars and contemporary authors, as well as up-to-dateï¿½ï¿½translations by award-winning translators.",TELUGU,30,Telugu,1,18,15,https://images-eu.ssl-images-amazon.com/images/I/51klMR3hvTL._SL160_.jpg,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,NAALO NENU,PATRICIA CRONIN MARCELLO,144579,4.6,,TELUGU,30,Telugu,1,13,20,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,RAATHILO THEMA,PATRICIA CRONIN MARCELLO,144459,0.0,,TELUGU,30,Telugu,2,2,18,,False,False,{'26': 2}
+2025-09-01T13:03:00.438596,justbooks_api,VEENILA MALLIKA,YS RANI,144532,0.0,,Telugu,30,Telugu,1,4,32,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,KAALAM KATHA,STEPHEN HAWKING,85631,0.0,,TELUGU,30,Telugu,1,3,204,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,SRI BRAMHA MAHAPURANAM,TULLEECHO INC,45277,0.0,,Telugu,30,Telugu,1,3,85,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,TELUGU KATHAKI J J,SAKAM NAGARAJA,21865,0.0,,TELUGU,30,Telugu,1,0,0,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,CHAMATKARAMANJARI,CHILAKAMARTI,22133,0.0,,TELUGU,30,Telugu,1,1,42,,False,False,{'26': 1}
+2025-09-01T13:03:00.438596,justbooks_api,PRIYA SAKHI,YANDAMOORI VEER,85662,0.0,,TELUGU,30,Telugu,3,29,29,,False,False,{'26': 3}

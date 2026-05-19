@@ -1,0 +1,186 @@
+{
+  "discovery_timestamp": "2025-09-01T13:00:43.217528",
+  "total_categories": 36,
+  "categories": {
+    "1": {
+      "name": "General",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "2": {
+      "name": "Classics",
+      "sample_books_count": 254,
+      "next_page_available": false
+    },
+    "3": {
+      "name": "Romance",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "4": {
+      "name": "Science",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "5": {
+      "name": "Mystery and Thrillers",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "6": {
+      "name": "Humor",
+      "sample_books_count": 166,
+      "next_page_available": false
+    },
+    "7": {
+      "name": "General",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "8": {
+      "name": "Business and Management",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "9": {
+      "name": "Business and Marketing",
+      "sample_books_count": 1,
+      "next_page_available": false
+    },
+    "10": {
+      "name": "Travel",
+      "sample_books_count": 144,
+      "next_page_available": false
+    },
+    "11": {
+      "name": "Parenting and Child Care",
+      "sample_books_count": 82,
+      "next_page_available": false
+    },
+    "12": {
+      "name": "Spirituality",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "13": {
+      "name": "Health and Fitness",
+      "sample_books_count": 254,
+      "next_page_available": false
+    },
+    "14": {
+      "name": "Cookery",
+      "sample_books_count": 248,
+      "next_page_available": false
+    },
+    "15": {
+      "name": "(Auto)Biography",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "16": {
+      "name": "Arts and Crafts",
+      "sample_books_count": 16,
+      "next_page_available": false
+    },
+    "17": {
+      "name": "History",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "18": {
+      "name": "Sports",
+      "sample_books_count": 46,
+      "next_page_available": false
+    },
+    "19": {
+      "name": "Trade, Investment, Finance",
+      "sample_books_count": 1,
+      "next_page_available": false
+    },
+    "20": {
+      "name": "SelfHelp",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "22": {
+      "name": "Geo-Politics",
+      "sample_books_count": 1,
+      "next_page_available": false
+    },
+    "26": {
+      "name": "Indian Writing",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "27": {
+      "name": "Hindi",
+      "sample_books_count": 5,
+      "next_page_available": false
+    },
+    "28": {
+      "name": "Tamil",
+      "sample_books_count": 78,
+      "next_page_available": false
+    },
+    "29": {
+      "name": "Kannada",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "30": {
+      "name": "Telugu",
+      "sample_books_count": 58,
+      "next_page_available": false
+    },
+    "31": {
+      "name": "Malayalam",
+      "sample_books_count": 1,
+      "next_page_available": false
+    },
+    "33": {
+      "name": "Marathi",
+      "sample_books_count": 2,
+      "next_page_available": false
+    },
+    "34": {
+      "name": "Teens",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "35": {
+      "name": "Pre-teens",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "36": {
+      "name": "Kids",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "37": {
+      "name": "Toddlers",
+      "sample_books_count": 121,
+      "next_page_available": false
+    },
+    "39": {
+      "name": "Comics",
+      "sample_books_count": 300,
+      "next_page_available": true
+    },
+    "41": {
+      "name": "Indian Writing",
+      "sample_books_count": 85,
+      "next_page_available": false
+    },
+    "64": {
+      "name": "Popular Science",
+      "sample_books_count": 109,
+      "next_page_available": false
+    },
+    "65": {
+      "name": "Reference",
+      "sample_books_count": 300,
+      "next_page_available": true
+    }
+  }
+}

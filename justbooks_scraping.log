@@ -1,0 +1,582 @@
+2025-09-01 12:58:03,019 - INFO - Output directory created: justbooks_complete_scraping_20250901_125803
+2025-09-01 12:58:03,019 - INFO - === PHASE 1: DISCOVERING ALL CATEGORIES ===
+2025-09-01 12:58:03,019 - INFO - Discovering categories from 1 to 100...
+2025-09-01 12:58:04,020 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 1}
+2025-09-01 12:58:04,800 - INFO - Found category 1: General
+2025-09-01 12:58:06,303 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 2}
+2025-09-01 12:58:06,541 - INFO - Found category 2: Classics
+2025-09-01 12:58:08,043 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 3}
+2025-09-01 12:58:08,283 - INFO - Found category 3: Romance
+2025-09-01 12:58:09,784 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 4}
+2025-09-01 12:58:10,023 - INFO - Found category 4: Science
+2025-09-01 12:58:11,524 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 5}
+2025-09-01 12:58:11,832 - INFO - Found category 5: Mystery and Thrillers
+2025-09-01 12:58:13,334 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 6}
+2025-09-01 12:58:13,524 - INFO - Found category 6: Humor
+2025-09-01 12:58:15,026 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 7}
+2025-09-01 12:58:15,231 - INFO - Found category 7: General
+2025-09-01 12:58:16,733 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 8}
+2025-09-01 12:58:16,969 - INFO - Found category 8: Business and Management
+2025-09-01 12:58:18,470 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 9}
+2025-09-01 12:58:18,524 - INFO - Found category 9: Business and Marketing
+2025-09-01 12:58:20,027 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 10}
+2025-09-01 12:58:20,199 - INFO - Found category 10: Travel
+2025-09-01 12:58:21,701 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 11}
+2025-09-01 12:58:21,826 - INFO - Found category 11: Parenting and Child Care
+2025-09-01 12:58:23,327 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 12}
+2025-09-01 12:58:23,569 - INFO - Found category 12: Spirituality
+2025-09-01 12:58:25,070 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 13}
+2025-09-01 12:58:25,263 - INFO - Found category 13: Health and Fitness
+2025-09-01 12:58:26,765 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 14}
+2025-09-01 12:58:26,954 - INFO - Found category 14: Cookery
+2025-09-01 12:58:28,455 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 15}
+2025-09-01 12:58:28,707 - INFO - Found category 15: (Auto)Biography
+2025-09-01 12:58:30,210 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 16}
+2025-09-01 12:58:30,265 - INFO - Found category 16: Arts and Crafts
+2025-09-01 12:58:31,766 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 17}
+2025-09-01 12:58:32,014 - INFO - Found category 17: History
+2025-09-01 12:58:33,516 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 18}
+2025-09-01 12:58:33,606 - INFO - Found category 18: Sports
+2025-09-01 12:58:35,110 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 19}
+2025-09-01 12:58:35,160 - INFO - Found category 19: Trade, Investment, Finance
+2025-09-01 12:58:36,662 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 20}
+2025-09-01 12:58:36,901 - INFO - Found category 20: SelfHelp
+2025-09-01 12:58:38,403 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 21}
+2025-09-01 12:58:39,954 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 22}
+2025-09-01 12:58:40,007 - INFO - Found category 22: Geo-Politics
+2025-09-01 12:58:41,509 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 23}
+2025-09-01 12:58:43,062 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 24}
+2025-09-01 12:58:44,612 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 25}
+2025-09-01 12:58:46,163 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 26}
+2025-09-01 12:58:46,398 - INFO - Found category 26: Indian Writing
+2025-09-01 12:58:47,900 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 27}
+2025-09-01 12:58:47,960 - INFO - Found category 27: Hindi
+2025-09-01 12:58:49,462 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 28}
+2025-09-01 12:58:49,558 - INFO - Found category 28: Tamil
+2025-09-01 12:58:51,060 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 29}
+2025-09-01 12:58:51,243 - INFO - Found category 29: Kannada
+2025-09-01 12:58:52,745 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 30}
+2025-09-01 12:58:52,843 - INFO - Found category 30: Telugu
+2025-09-01 12:58:54,345 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 31}
+2025-09-01 12:58:54,403 - INFO - Found category 31: Malayalam
+2025-09-01 12:58:55,905 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 32}
+2025-09-01 12:58:57,458 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 33}
+2025-09-01 12:58:57,507 - INFO - Found category 33: Marathi
+2025-09-01 12:58:59,008 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 34}
+2025-09-01 12:58:59,254 - INFO - Found category 34: Teens
+2025-09-01 12:59:00,755 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 35}
+2025-09-01 12:59:00,960 - INFO - Found category 35: Pre-teens
+2025-09-01 12:59:02,462 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 36}
+2025-09-01 12:59:02,746 - INFO - Found category 36: Kids
+2025-09-01 12:59:04,248 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 37}
+2025-09-01 12:59:04,396 - INFO - Found category 37: Toddlers
+2025-09-01 12:59:05,898 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 38}
+2025-09-01 12:59:07,448 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 39}
+2025-09-01 12:59:07,652 - INFO - Found category 39: Comics
+2025-09-01 12:59:09,153 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 40}
+2025-09-01 12:59:10,703 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 41}
+2025-09-01 12:59:10,835 - INFO - Found category 41: Indian Writing
+2025-09-01 12:59:12,336 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 42}
+2025-09-01 12:59:13,888 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 43}
+2025-09-01 12:59:15,437 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 44}
+2025-09-01 12:59:16,985 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 45}
+2025-09-01 12:59:18,533 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 46}
+2025-09-01 12:59:20,080 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 47}
+2025-09-01 12:59:21,633 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 48}
+2025-09-01 12:59:23,183 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 49}
+2025-09-01 12:59:24,732 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 50}
+2025-09-01 12:59:26,280 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 51}
+2025-09-01 12:59:27,829 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 52}
+2025-09-01 12:59:29,375 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 53}
+2025-09-01 12:59:30,925 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 54}
+2025-09-01 12:59:32,475 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 55}
+2025-09-01 12:59:34,025 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 56}
+2025-09-01 12:59:35,573 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 57}
+2025-09-01 12:59:37,120 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 58}
+2025-09-01 12:59:38,666 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 59}
+2025-09-01 12:59:40,214 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 60}
+2025-09-01 12:59:41,764 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 61}
+2025-09-01 12:59:43,321 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 62}
+2025-09-01 12:59:44,870 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 63}
+2025-09-01 12:59:46,421 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 64}
+2025-09-01 12:59:46,554 - INFO - Found category 64: Popular Science
+2025-09-01 12:59:48,055 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 65}
+2025-09-01 12:59:48,262 - INFO - Found category 65: Reference
+2025-09-01 12:59:49,765 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 66}
+2025-09-01 12:59:51,322 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 67}
+2025-09-01 12:59:52,869 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 68}
+2025-09-01 12:59:54,417 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 69}
+2025-09-01 12:59:55,966 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 70}
+2025-09-01 12:59:57,519 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 71}
+2025-09-01 12:59:59,067 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 72}
+2025-09-01 13:00:00,615 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 73}
+2025-09-01 13:00:02,169 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 74}
+2025-09-01 13:00:03,771 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 75}
+2025-09-01 13:00:05,325 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 76}
+2025-09-01 13:00:06,874 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 77}
+2025-09-01 13:00:08,427 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 78}
+2025-09-01 13:00:09,983 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 79}
+2025-09-01 13:00:11,572 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 80}
+2025-09-01 13:00:13,124 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 81}
+2025-09-01 13:00:14,676 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 82}
+2025-09-01 13:00:16,224 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 83}
+2025-09-01 13:00:17,772 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 84}
+2025-09-01 13:00:19,325 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 85}
+2025-09-01 13:00:20,915 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 86}
+2025-09-01 13:00:22,469 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 87}
+2025-09-01 13:00:24,020 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 88}
+2025-09-01 13:00:25,574 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 89}
+2025-09-01 13:00:27,122 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 90}
+2025-09-01 13:00:28,670 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 91}
+2025-09-01 13:00:30,240 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 92}
+2025-09-01 13:00:31,789 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 93}
+2025-09-01 13:00:33,363 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 94}
+2025-09-01 13:00:34,912 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 95}
+2025-09-01 13:00:36,459 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 96}
+2025-09-01 13:00:38,008 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 97}
+2025-09-01 13:00:39,556 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 98}
+2025-09-01 13:00:41,105 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 99}
+2025-09-01 13:00:42,655 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 100}
+2025-09-01 13:00:43,216 - INFO - Discovery complete. Found 36 categories.
+2025-09-01 13:00:43,220 - INFO - Categories summary saved to: justbooks_complete_scraping_20250901_125803\discovered_categories.json
+2025-09-01 13:00:43,220 - INFO - === PHASE 2: SCRAPING ALL CATEGORIES ===
+2025-09-01 13:00:43,220 - INFO - Will scrape 36 categories:
+2025-09-01 13:00:43,221 - INFO -   Category 1: General
+2025-09-01 13:00:43,221 - INFO -   Category 2: Classics
+2025-09-01 13:00:43,222 - INFO -   Category 3: Romance
+2025-09-01 13:00:43,222 - INFO -   Category 4: Science
+2025-09-01 13:00:43,222 - INFO -   Category 5: Mystery and Thrillers
+2025-09-01 13:00:43,223 - INFO -   Category 6: Humor
+2025-09-01 13:00:43,223 - INFO -   Category 7: General
+2025-09-01 13:00:43,223 - INFO -   Category 8: Business and Management
+2025-09-01 13:00:43,224 - INFO -   Category 9: Business and Marketing
+2025-09-01 13:00:43,224 - INFO -   Category 10: Travel
+2025-09-01 13:00:43,225 - INFO -   Category 11: Parenting and Child Care
+2025-09-01 13:00:43,225 - INFO -   Category 12: Spirituality
+2025-09-01 13:00:43,225 - INFO -   Category 13: Health and Fitness
+2025-09-01 13:00:43,226 - INFO -   Category 14: Cookery
+2025-09-01 13:00:43,226 - INFO -   Category 15: (Auto)Biography
+2025-09-01 13:00:43,226 - INFO -   Category 16: Arts and Crafts
+2025-09-01 13:00:43,227 - INFO -   Category 17: History
+2025-09-01 13:00:43,227 - INFO -   Category 18: Sports
+2025-09-01 13:00:43,228 - INFO -   Category 19: Trade, Investment, Finance
+2025-09-01 13:00:43,228 - INFO -   Category 20: SelfHelp
+2025-09-01 13:00:43,229 - INFO -   Category 22: Geo-Politics
+2025-09-01 13:00:43,229 - INFO -   Category 26: Indian Writing
+2025-09-01 13:00:43,229 - INFO -   Category 27: Hindi
+2025-09-01 13:00:43,229 - INFO -   Category 28: Tamil
+2025-09-01 13:00:43,230 - INFO -   Category 29: Kannada
+2025-09-01 13:00:43,230 - INFO -   Category 30: Telugu
+2025-09-01 13:00:43,230 - INFO -   Category 31: Malayalam
+2025-09-01 13:00:43,231 - INFO -   Category 33: Marathi
+2025-09-01 13:00:43,231 - INFO -   Category 34: Teens
+2025-09-01 13:00:43,232 - INFO -   Category 35: Pre-teens
+2025-09-01 13:00:43,232 - INFO -   Category 36: Kids
+2025-09-01 13:00:43,232 - INFO -   Category 37: Toddlers
+2025-09-01 13:00:43,233 - INFO -   Category 39: Comics
+2025-09-01 13:00:43,233 - INFO -   Category 41: Indian Writing
+2025-09-01 13:00:43,233 - INFO -   Category 64: Popular Science
+2025-09-01 13:00:43,233 - INFO -   Category 65: Reference
+2025-09-01 13:00:43,234 - INFO - Scraping 1/36: General (ID: 1)
+2025-09-01 13:00:43,234 - INFO - Starting to scrape category 1
+2025-09-01 13:00:44,235 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 1}
+2025-09-01 13:00:44,984 - INFO - Found 300 books on page 1 of category 1
+2025-09-01 13:00:45,985 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 1}
+2025-09-01 13:00:46,190 - INFO - Found 300 books on page 2 of category 1
+2025-09-01 13:00:47,190 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 1}
+2025-09-01 13:00:47,383 - INFO - Found 300 books on page 3 of category 1
+2025-09-01 13:00:48,385 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 1}
+2025-09-01 13:00:48,569 - INFO - Found 300 books on page 4 of category 1
+2025-09-01 13:00:49,571 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 5, 'categories': 1}
+2025-09-01 13:00:49,835 - INFO - Found 300 books on page 5 of category 1
+2025-09-01 13:00:50,836 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 6, 'categories': 1}
+2025-09-01 13:00:51,016 - INFO - Found 300 books on page 6 of category 1
+2025-09-01 13:00:52,017 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 7, 'categories': 1}
+2025-09-01 13:00:52,242 - INFO - Found 300 books on page 7 of category 1
+2025-09-01 13:00:53,242 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 8, 'categories': 1}
+2025-09-01 13:00:53,439 - INFO - Found 300 books on page 8 of category 1
+2025-09-01 13:00:54,440 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 9, 'categories': 1}
+2025-09-01 13:00:54,665 - INFO - Found 300 books on page 9 of category 1
+2025-09-01 13:00:55,667 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 10, 'categories': 1}
+2025-09-01 13:00:55,883 - INFO - Found 300 books on page 10 of category 1
+2025-09-01 13:00:56,884 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 11, 'categories': 1}
+2025-09-01 13:00:57,080 - INFO - Found 300 books on page 11 of category 1
+2025-09-01 13:00:58,081 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 12, 'categories': 1}
+2025-09-01 13:00:58,331 - INFO - Found 300 books on page 12 of category 1
+2025-09-01 13:00:59,332 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 13, 'categories': 1}
+2025-09-01 13:00:59,521 - INFO - Found 300 books on page 13 of category 1
+2025-09-01 13:01:00,522 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 14, 'categories': 1}
+2025-09-01 13:01:00,776 - INFO - Found 300 books on page 14 of category 1
+2025-09-01 13:01:01,778 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 15, 'categories': 1}
+2025-09-01 13:01:02,019 - INFO - Found 300 books on page 15 of category 1
+2025-09-01 13:01:03,021 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 16, 'categories': 1}
+2025-09-01 13:01:03,237 - INFO - Found 300 books on page 16 of category 1
+2025-09-01 13:01:04,238 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 17, 'categories': 1}
+2025-09-01 13:01:04,442 - INFO - Found 300 books on page 17 of category 1
+2025-09-01 13:01:05,443 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 18, 'categories': 1}
+2025-09-01 13:01:05,646 - INFO - Found 300 books on page 18 of category 1
+2025-09-01 13:01:06,648 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 19, 'categories': 1}
+2025-09-01 13:01:06,906 - INFO - Found 300 books on page 19 of category 1
+2025-09-01 13:01:07,907 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 20, 'categories': 1}
+2025-09-01 13:01:08,123 - INFO - Found 300 books on page 20 of category 1
+2025-09-01 13:01:09,124 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 21, 'categories': 1}
+2025-09-01 13:01:09,330 - INFO - Found 300 books on page 21 of category 1
+2025-09-01 13:01:10,332 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 22, 'categories': 1}
+2025-09-01 13:01:10,486 - INFO - Found 161 books on page 22 of category 1
+2025-09-01 13:01:10,487 - INFO - No more pages available for category 1
+2025-09-01 13:01:10,487 - INFO - Total books found for category 1: 6461
+2025-09-01 13:01:10,721 - INFO - Saved 6461 books to justbooks_complete_scraping_20250901_125803\category_1_General.csv
+2025-09-01 13:01:12,725 - INFO - Scraping 2/36: Classics (ID: 2)
+2025-09-01 13:01:12,725 - INFO - Starting to scrape category 2
+2025-09-01 13:01:13,726 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 2}
+2025-09-01 13:01:13,955 - INFO - Found 254 books on page 1 of category 2
+2025-09-01 13:01:13,955 - INFO - No more pages available for category 2
+2025-09-01 13:01:13,956 - INFO - Total books found for category 2: 254
+2025-09-01 13:01:13,982 - INFO - Saved 254 books to justbooks_complete_scraping_20250901_125803\category_2_Classics.csv
+2025-09-01 13:01:15,984 - INFO - Scraping 3/36: Romance (ID: 3)
+2025-09-01 13:01:15,984 - INFO - Starting to scrape category 3
+2025-09-01 13:01:16,984 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 3}
+2025-09-01 13:01:17,220 - INFO - Found 300 books on page 1 of category 3
+2025-09-01 13:01:18,221 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 3}
+2025-09-01 13:01:18,498 - INFO - Found 300 books on page 2 of category 3
+2025-09-01 13:01:19,498 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 3}
+2025-09-01 13:01:19,793 - INFO - Found 300 books on page 3 of category 3
+2025-09-01 13:01:20,794 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 3}
+2025-09-01 13:01:21,041 - INFO - Found 300 books on page 4 of category 3
+2025-09-01 13:01:22,043 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 5, 'categories': 3}
+2025-09-01 13:01:22,282 - INFO - Found 300 books on page 5 of category 3
+2025-09-01 13:01:23,283 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 6, 'categories': 3}
+2025-09-01 13:01:23,414 - INFO - Found 118 books on page 6 of category 3
+2025-09-01 13:01:23,415 - INFO - No more pages available for category 3
+2025-09-01 13:01:23,415 - INFO - Total books found for category 3: 1618
+2025-09-01 13:01:23,468 - INFO - Saved 1618 books to justbooks_complete_scraping_20250901_125803\category_3_Romance.csv
+2025-09-01 13:01:25,469 - INFO - Scraping 4/36: Science (ID: 4)
+2025-09-01 13:01:25,469 - INFO - Starting to scrape category 4
+2025-09-01 13:01:26,470 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 4}
+2025-09-01 13:01:26,702 - INFO - Found 300 books on page 1 of category 4
+2025-09-01 13:01:27,703 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 4}
+2025-09-01 13:01:27,749 - INFO - No more books found for category 4 at page 2
+2025-09-01 13:01:27,750 - INFO - Total books found for category 4: 300
+2025-09-01 13:01:27,788 - INFO - Saved 300 books to justbooks_complete_scraping_20250901_125803\category_4_Science.csv
+2025-09-01 13:01:29,790 - INFO - Scraping 5/36: Mystery and Thrillers (ID: 5)
+2025-09-01 13:01:29,790 - INFO - Starting to scrape category 5
+2025-09-01 13:01:30,791 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 5}
+2025-09-01 13:01:31,018 - INFO - Found 300 books on page 1 of category 5
+2025-09-01 13:01:32,019 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 5}
+2025-09-01 13:01:32,221 - INFO - Found 300 books on page 2 of category 5
+2025-09-01 13:01:33,222 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 5}
+2025-09-01 13:01:33,457 - INFO - Found 300 books on page 3 of category 5
+2025-09-01 13:01:34,459 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 5}
+2025-09-01 13:01:34,702 - INFO - Found 300 books on page 4 of category 5
+2025-09-01 13:01:35,704 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 5, 'categories': 5}
+2025-09-01 13:01:35,889 - INFO - Found 231 books on page 5 of category 5
+2025-09-01 13:01:35,890 - INFO - No more pages available for category 5
+2025-09-01 13:01:35,890 - INFO - Total books found for category 5: 1431
+2025-09-01 13:01:35,968 - INFO - Saved 1431 books to justbooks_complete_scraping_20250901_125803\category_5_Mystery_and_Thrillers.csv
+2025-09-01 13:01:37,970 - INFO - Scraping 6/36: Humor (ID: 6)
+2025-09-01 13:01:37,971 - INFO - Starting to scrape category 6
+2025-09-01 13:01:38,971 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 6}
+2025-09-01 13:01:39,159 - INFO - Found 166 books on page 1 of category 6
+2025-09-01 13:01:39,159 - INFO - No more pages available for category 6
+2025-09-01 13:01:39,160 - INFO - Total books found for category 6: 166
+2025-09-01 13:01:39,182 - INFO - Saved 166 books to justbooks_complete_scraping_20250901_125803\category_6_Humor.csv
+2025-09-01 13:01:41,183 - INFO - Scraping 7/36: General (ID: 7)
+2025-09-01 13:01:41,183 - INFO - Starting to scrape category 7
+2025-09-01 13:01:42,184 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 7}
+2025-09-01 13:01:42,399 - INFO - Found 300 books on page 1 of category 7
+2025-09-01 13:01:43,401 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 7}
+2025-09-01 13:01:43,624 - INFO - Found 300 books on page 2 of category 7
+2025-09-01 13:01:44,625 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 7}
+2025-09-01 13:01:44,741 - INFO - Found 65 books on page 3 of category 7
+2025-09-01 13:01:44,741 - INFO - No more pages available for category 7
+2025-09-01 13:01:44,741 - INFO - Total books found for category 7: 665
+2025-09-01 13:01:44,769 - INFO - Saved 665 books to justbooks_complete_scraping_20250901_125803\category_7_General.csv
+2025-09-01 13:01:46,771 - INFO - Scraping 8/36: Business and Management (ID: 8)
+2025-09-01 13:01:46,771 - INFO - Starting to scrape category 8
+2025-09-01 13:01:47,771 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 8}
+2025-09-01 13:01:48,038 - INFO - Found 300 books on page 1 of category 8
+2025-09-01 13:01:49,040 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 8}
+2025-09-01 13:01:49,290 - INFO - Found 300 books on page 2 of category 8
+2025-09-01 13:01:50,292 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 8}
+2025-09-01 13:01:50,532 - INFO - Found 300 books on page 3 of category 8
+2025-09-01 13:01:51,533 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 8}
+2025-09-01 13:01:51,707 - INFO - Found 222 books on page 4 of category 8
+2025-09-01 13:01:51,708 - INFO - No more pages available for category 8
+2025-09-01 13:01:51,708 - INFO - Total books found for category 8: 1122
+2025-09-01 13:01:51,762 - INFO - Saved 1122 books to justbooks_complete_scraping_20250901_125803\category_8_Business_and_Management.csv
+2025-09-01 13:01:53,764 - INFO - Scraping 9/36: Business and Marketing (ID: 9)
+2025-09-01 13:01:53,764 - INFO - Starting to scrape category 9
+2025-09-01 13:01:54,766 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 9}
+2025-09-01 13:01:54,808 - INFO - Found 1 books on page 1 of category 9
+2025-09-01 13:01:54,808 - INFO - No more pages available for category 9
+2025-09-01 13:01:54,808 - INFO - Total books found for category 9: 1
+2025-09-01 13:01:54,811 - INFO - Saved 1 books to justbooks_complete_scraping_20250901_125803\category_9_Business_and_Marketing.csv
+2025-09-01 13:01:56,812 - INFO - Scraping 10/36: Travel (ID: 10)
+2025-09-01 13:01:56,812 - INFO - Starting to scrape category 10
+2025-09-01 13:01:57,814 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 10}
+2025-09-01 13:01:57,980 - INFO - Found 144 books on page 1 of category 10
+2025-09-01 13:01:57,980 - INFO - No more pages available for category 10
+2025-09-01 13:01:57,981 - INFO - Total books found for category 10: 144
+2025-09-01 13:01:58,000 - INFO - Saved 144 books to justbooks_complete_scraping_20250901_125803\category_10_Travel.csv
+2025-09-01 13:02:00,001 - INFO - Scraping 11/36: Parenting and Child Care (ID: 11)
+2025-09-01 13:02:00,001 - INFO - Starting to scrape category 11
+2025-09-01 13:02:01,003 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 11}
+2025-09-01 13:02:01,128 - INFO - Found 82 books on page 1 of category 11
+2025-09-01 13:02:01,128 - INFO - No more pages available for category 11
+2025-09-01 13:02:01,128 - INFO - Total books found for category 11: 82
+2025-09-01 13:02:01,138 - INFO - Saved 82 books to justbooks_complete_scraping_20250901_125803\category_11_Parenting_and_Child_Care.csv
+2025-09-01 13:02:03,139 - INFO - Scraping 12/36: Spirituality (ID: 12)
+2025-09-01 13:02:03,139 - INFO - Starting to scrape category 12
+2025-09-01 13:02:04,140 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 12}
+2025-09-01 13:02:04,360 - INFO - Found 300 books on page 1 of category 12
+2025-09-01 13:02:05,361 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 12}
+2025-09-01 13:02:05,579 - INFO - Found 300 books on page 2 of category 12
+2025-09-01 13:02:06,580 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 12}
+2025-09-01 13:02:06,705 - INFO - Found 71 books on page 3 of category 12
+2025-09-01 13:02:06,706 - INFO - No more pages available for category 12
+2025-09-01 13:02:06,706 - INFO - Total books found for category 12: 671
+2025-09-01 13:02:06,724 - INFO - Saved 671 books to justbooks_complete_scraping_20250901_125803\category_12_Spirituality.csv
+2025-09-01 13:02:08,725 - INFO - Scraping 13/36: Health and Fitness (ID: 13)
+2025-09-01 13:02:08,725 - INFO - Starting to scrape category 13
+2025-09-01 13:02:09,726 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 13}
+2025-09-01 13:02:09,910 - INFO - Found 254 books on page 1 of category 13
+2025-09-01 13:02:09,910 - INFO - No more pages available for category 13
+2025-09-01 13:02:09,910 - INFO - Total books found for category 13: 254
+2025-09-01 13:02:09,921 - INFO - Saved 254 books to justbooks_complete_scraping_20250901_125803\category_13_Health_and_Fitness.csv
+2025-09-01 13:02:11,922 - INFO - Scraping 14/36: Cookery (ID: 14)
+2025-09-01 13:02:11,922 - INFO - Starting to scrape category 14
+2025-09-01 13:02:12,924 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 14}
+2025-09-01 13:02:13,095 - INFO - Found 248 books on page 1 of category 14
+2025-09-01 13:02:13,095 - INFO - No more pages available for category 14
+2025-09-01 13:02:13,095 - INFO - Total books found for category 14: 248
+2025-09-01 13:02:13,106 - INFO - Saved 248 books to justbooks_complete_scraping_20250901_125803\category_14_Cookery.csv
+2025-09-01 13:02:15,107 - INFO - Scraping 15/36: (Auto)Biography (ID: 15)
+2025-09-01 13:02:15,108 - INFO - Starting to scrape category 15
+2025-09-01 13:02:16,110 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 15}
+2025-09-01 13:02:16,323 - INFO - Found 300 books on page 1 of category 15
+2025-09-01 13:02:17,324 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 15}
+2025-09-01 13:02:17,499 - INFO - Found 217 books on page 2 of category 15
+2025-09-01 13:02:17,499 - INFO - No more pages available for category 15
+2025-09-01 13:02:17,500 - INFO - Total books found for category 15: 517
+2025-09-01 13:02:17,542 - INFO - Saved 517 books to justbooks_complete_scraping_20250901_125803\category_15_(Auto)Biography.csv
+2025-09-01 13:02:19,545 - INFO - Scraping 16/36: Arts and Crafts (ID: 16)
+2025-09-01 13:02:19,545 - INFO - Starting to scrape category 16
+2025-09-01 13:02:20,545 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 16}
+2025-09-01 13:02:20,590 - INFO - Found 16 books on page 1 of category 16
+2025-09-01 13:02:20,590 - INFO - No more pages available for category 16
+2025-09-01 13:02:20,591 - INFO - Total books found for category 16: 16
+2025-09-01 13:02:20,593 - INFO - Saved 16 books to justbooks_complete_scraping_20250901_125803\category_16_Arts_and_Crafts.csv
+2025-09-01 13:02:22,593 - INFO - Scraping 17/36: History (ID: 17)
+2025-09-01 13:02:22,593 - INFO - Starting to scrape category 17
+2025-09-01 13:02:23,594 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 17}
+2025-09-01 13:02:23,813 - INFO - Found 300 books on page 1 of category 17
+2025-09-01 13:02:24,814 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 17}
+2025-09-01 13:02:24,899 - INFO - Found 23 books on page 2 of category 17
+2025-09-01 13:02:24,900 - INFO - No more pages available for category 17
+2025-09-01 13:02:24,900 - INFO - Total books found for category 17: 323
+2025-09-01 13:02:24,934 - INFO - Saved 323 books to justbooks_complete_scraping_20250901_125803\category_17_History.csv
+2025-09-01 13:02:26,936 - INFO - Scraping 18/36: Sports (ID: 18)
+2025-09-01 13:02:26,937 - INFO - Starting to scrape category 18
+2025-09-01 13:02:27,938 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 18}
+2025-09-01 13:02:28,023 - INFO - Found 46 books on page 1 of category 18
+2025-09-01 13:02:28,023 - INFO - No more pages available for category 18
+2025-09-01 13:02:28,023 - INFO - Total books found for category 18: 46
+2025-09-01 13:02:28,040 - INFO - Saved 46 books to justbooks_complete_scraping_20250901_125803\category_18_Sports.csv
+2025-09-01 13:02:30,042 - INFO - Scraping 19/36: Trade, Investment, Finance (ID: 19)
+2025-09-01 13:02:30,042 - INFO - Starting to scrape category 19
+2025-09-01 13:02:31,043 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 19}
+2025-09-01 13:02:31,086 - INFO - Found 1 books on page 1 of category 19
+2025-09-01 13:02:31,086 - INFO - No more pages available for category 19
+2025-09-01 13:02:31,086 - INFO - Total books found for category 19: 1
+2025-09-01 13:02:31,091 - INFO - Saved 1 books to justbooks_complete_scraping_20250901_125803\category_19_Trade,_Investment,_Finance.csv
+2025-09-01 13:02:33,092 - INFO - Scraping 20/36: SelfHelp (ID: 20)
+2025-09-01 13:02:33,092 - INFO - Starting to scrape category 20
+2025-09-01 13:02:34,095 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 20}
+2025-09-01 13:02:34,331 - INFO - Found 300 books on page 1 of category 20
+2025-09-01 13:02:35,332 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 20}
+2025-09-01 13:02:35,572 - INFO - Found 300 books on page 2 of category 20
+2025-09-01 13:02:36,573 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 20}
+2025-09-01 13:02:36,749 - INFO - Found 190 books on page 3 of category 20
+2025-09-01 13:02:36,750 - INFO - No more pages available for category 20
+2025-09-01 13:02:36,750 - INFO - Total books found for category 20: 790
+2025-09-01 13:02:36,795 - INFO - Saved 790 books to justbooks_complete_scraping_20250901_125803\category_20_SelfHelp.csv
+2025-09-01 13:02:38,796 - INFO - Scraping 21/36: Geo-Politics (ID: 22)
+2025-09-01 13:02:38,796 - INFO - Starting to scrape category 22
+2025-09-01 13:02:39,797 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 22}
+2025-09-01 13:02:39,851 - INFO - Found 1 books on page 1 of category 22
+2025-09-01 13:02:39,851 - INFO - No more pages available for category 22
+2025-09-01 13:02:39,852 - INFO - Total books found for category 22: 1
+2025-09-01 13:02:39,863 - INFO - Saved 1 books to justbooks_complete_scraping_20250901_125803\category_22_Geo-Politics.csv
+2025-09-01 13:02:41,865 - INFO - Scraping 22/36: Indian Writing (ID: 26)
+2025-09-01 13:02:41,865 - INFO - Starting to scrape category 26
+2025-09-01 13:02:42,866 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 26}
+2025-09-01 13:02:43,107 - INFO - Found 300 books on page 1 of category 26
+2025-09-01 13:02:44,109 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 26}
+2025-09-01 13:02:44,330 - INFO - Found 300 books on page 2 of category 26
+2025-09-01 13:02:45,332 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 26}
+2025-09-01 13:02:45,575 - INFO - Found 300 books on page 3 of category 26
+2025-09-01 13:02:46,575 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 26}
+2025-09-01 13:02:46,739 - INFO - Found 113 books on page 4 of category 26
+2025-09-01 13:02:46,739 - INFO - No more pages available for category 26
+2025-09-01 13:02:46,740 - INFO - Total books found for category 26: 1013
+2025-09-01 13:02:46,814 - INFO - Saved 1013 books to justbooks_complete_scraping_20250901_125803\category_26_Indian_Writing.csv
+2025-09-01 13:02:48,815 - INFO - Scraping 23/36: Hindi (ID: 27)
+2025-09-01 13:02:48,815 - INFO - Starting to scrape category 27
+2025-09-01 13:02:49,817 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 27}
+2025-09-01 13:02:49,866 - INFO - Found 5 books on page 1 of category 27
+2025-09-01 13:02:49,866 - INFO - No more pages available for category 27
+2025-09-01 13:02:49,867 - INFO - Total books found for category 27: 5
+2025-09-01 13:02:49,878 - INFO - Saved 5 books to justbooks_complete_scraping_20250901_125803\category_27_Hindi.csv
+2025-09-01 13:02:51,880 - INFO - Scraping 24/36: Tamil (ID: 28)
+2025-09-01 13:02:51,880 - INFO - Starting to scrape category 28
+2025-09-01 13:02:52,882 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 28}
+2025-09-01 13:02:52,976 - INFO - Found 78 books on page 1 of category 28
+2025-09-01 13:02:52,977 - INFO - No more pages available for category 28
+2025-09-01 13:02:52,977 - INFO - Total books found for category 28: 78
+2025-09-01 13:02:52,991 - INFO - Saved 78 books to justbooks_complete_scraping_20250901_125803\category_28_Tamil.csv
+2025-09-01 13:02:54,993 - INFO - Scraping 25/36: Kannada (ID: 29)
+2025-09-01 13:02:54,993 - INFO - Starting to scrape category 29
+2025-09-01 13:02:55,994 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 29}
+2025-09-01 13:02:56,189 - INFO - Found 300 books on page 1 of category 29
+2025-09-01 13:02:57,190 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 29}
+2025-09-01 13:02:57,279 - INFO - Found 72 books on page 2 of category 29
+2025-09-01 13:02:57,280 - INFO - No more pages available for category 29
+2025-09-01 13:02:57,280 - INFO - Total books found for category 29: 372
+2025-09-01 13:02:57,305 - INFO - Saved 372 books to justbooks_complete_scraping_20250901_125803\category_29_Kannada.csv
+2025-09-01 13:02:59,306 - INFO - Scraping 26/36: Telugu (ID: 30)
+2025-09-01 13:02:59,306 - INFO - Starting to scrape category 30
+2025-09-01 13:03:00,309 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 30}
+2025-09-01 13:03:00,438 - INFO - Found 58 books on page 1 of category 30
+2025-09-01 13:03:00,439 - INFO - No more pages available for category 30
+2025-09-01 13:03:00,439 - INFO - Total books found for category 30: 58
+2025-09-01 13:03:00,453 - INFO - Saved 58 books to justbooks_complete_scraping_20250901_125803\category_30_Telugu.csv
+2025-09-01 13:03:02,454 - INFO - Scraping 27/36: Malayalam (ID: 31)
+2025-09-01 13:03:02,454 - INFO - Starting to scrape category 31
+2025-09-01 13:03:03,455 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 31}
+2025-09-01 13:03:03,506 - INFO - Found 1 books on page 1 of category 31
+2025-09-01 13:03:03,508 - INFO - No more pages available for category 31
+2025-09-01 13:03:03,508 - INFO - Total books found for category 31: 1
+2025-09-01 13:03:03,518 - INFO - Saved 1 books to justbooks_complete_scraping_20250901_125803\category_31_Malayalam.csv
+2025-09-01 13:03:05,520 - INFO - Scraping 28/36: Marathi (ID: 33)
+2025-09-01 13:03:05,520 - INFO - Starting to scrape category 33
+2025-09-01 13:03:06,521 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 33}
+2025-09-01 13:03:06,571 - INFO - Found 2 books on page 1 of category 33
+2025-09-01 13:03:06,571 - INFO - No more pages available for category 33
+2025-09-01 13:03:06,571 - INFO - Total books found for category 33: 2
+2025-09-01 13:03:06,582 - INFO - Saved 2 books to justbooks_complete_scraping_20250901_125803\category_33_Marathi.csv
+2025-09-01 13:03:08,584 - INFO - Scraping 29/36: Teens (ID: 34)
+2025-09-01 13:03:08,584 - INFO - Starting to scrape category 34
+2025-09-01 13:03:09,585 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 34}
+2025-09-01 13:03:09,822 - INFO - Found 300 books on page 1 of category 34
+2025-09-01 13:03:10,824 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 34}
+2025-09-01 13:03:11,015 - INFO - Found 300 books on page 2 of category 34
+2025-09-01 13:03:12,017 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 34}
+2025-09-01 13:03:12,257 - INFO - Found 300 books on page 3 of category 34
+2025-09-01 13:03:13,257 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 34}
+2025-09-01 13:03:13,453 - INFO - Found 300 books on page 4 of category 34
+2025-09-01 13:03:14,454 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 5, 'categories': 34}
+2025-09-01 13:03:14,590 - INFO - Found 124 books on page 5 of category 34
+2025-09-01 13:03:14,590 - INFO - No more pages available for category 34
+2025-09-01 13:03:14,591 - INFO - Total books found for category 34: 1324
+2025-09-01 13:03:14,675 - INFO - Saved 1324 books to justbooks_complete_scraping_20250901_125803\category_34_Teens.csv
+2025-09-01 13:03:16,677 - INFO - Scraping 30/36: Pre-teens (ID: 35)
+2025-09-01 13:03:16,678 - INFO - Starting to scrape category 35
+2025-09-01 13:03:17,679 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 35}
+2025-09-01 13:03:17,868 - INFO - Found 300 books on page 1 of category 35
+2025-09-01 13:03:18,869 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 35}
+2025-09-01 13:03:19,065 - INFO - Found 300 books on page 2 of category 35
+2025-09-01 13:03:20,067 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 35}
+2025-09-01 13:03:20,284 - INFO - Found 300 books on page 3 of category 35
+2025-09-01 13:03:21,286 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 35}
+2025-09-01 13:03:21,484 - INFO - Found 300 books on page 4 of category 35
+2025-09-01 13:03:22,485 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 5, 'categories': 35}
+2025-09-01 13:03:22,684 - INFO - Found 300 books on page 5 of category 35
+2025-09-01 13:03:23,685 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 6, 'categories': 35}
+2025-09-01 13:03:23,868 - INFO - Found 241 books on page 6 of category 35
+2025-09-01 13:03:23,868 - INFO - No more pages available for category 35
+2025-09-01 13:03:23,869 - INFO - Total books found for category 35: 1741
+2025-09-01 13:03:23,949 - INFO - Saved 1741 books to justbooks_complete_scraping_20250901_125803\category_35_Pre-teens.csv
+2025-09-01 13:03:25,951 - INFO - Scraping 31/36: Kids (ID: 36)
+2025-09-01 13:03:25,951 - INFO - Starting to scrape category 36
+2025-09-01 13:03:26,953 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 36}
+2025-09-01 13:03:27,147 - INFO - Found 300 books on page 1 of category 36
+2025-09-01 13:03:28,148 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 36}
+2025-09-01 13:03:28,386 - INFO - Found 300 books on page 2 of category 36
+2025-09-01 13:03:29,388 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 36}
+2025-09-01 13:03:29,584 - INFO - Found 300 books on page 3 of category 36
+2025-09-01 13:03:30,586 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 4, 'categories': 36}
+2025-09-01 13:03:30,778 - INFO - Found 300 books on page 4 of category 36
+2025-09-01 13:03:31,779 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 5, 'categories': 36}
+2025-09-01 13:03:31,985 - INFO - Found 300 books on page 5 of category 36
+2025-09-01 13:03:32,987 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 6, 'categories': 36}
+2025-09-01 13:03:33,188 - INFO - Found 300 books on page 6 of category 36
+2025-09-01 13:03:34,189 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 7, 'categories': 36}
+2025-09-01 13:03:34,415 - INFO - Found 300 books on page 7 of category 36
+2025-09-01 13:03:35,416 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 8, 'categories': 36}
+2025-09-01 13:03:35,603 - INFO - Found 300 books on page 8 of category 36
+2025-09-01 13:03:36,604 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 9, 'categories': 36}
+2025-09-01 13:03:36,815 - INFO - Found 300 books on page 9 of category 36
+2025-09-01 13:03:37,817 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 10, 'categories': 36}
+2025-09-01 13:03:38,016 - INFO - Found 300 books on page 10 of category 36
+2025-09-01 13:03:39,017 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 11, 'categories': 36}
+2025-09-01 13:03:39,217 - INFO - Found 300 books on page 11 of category 36
+2025-09-01 13:03:40,218 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 12, 'categories': 36}
+2025-09-01 13:03:40,421 - INFO - Found 300 books on page 12 of category 36
+2025-09-01 13:03:41,423 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 13, 'categories': 36}
+2025-09-01 13:03:41,617 - INFO - Found 300 books on page 13 of category 36
+2025-09-01 13:03:42,619 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 14, 'categories': 36}
+2025-09-01 13:03:42,812 - INFO - Found 300 books on page 14 of category 36
+2025-09-01 13:03:43,814 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 15, 'categories': 36}
+2025-09-01 13:03:43,908 - INFO - Found 65 books on page 15 of category 36
+2025-09-01 13:03:43,908 - INFO - No more pages available for category 36
+2025-09-01 13:03:43,909 - INFO - Total books found for category 36: 4265
+2025-09-01 13:03:44,033 - INFO - Saved 4265 books to justbooks_complete_scraping_20250901_125803\category_36_Kids.csv
+2025-09-01 13:03:46,037 - INFO - Scraping 32/36: Toddlers (ID: 37)
+2025-09-01 13:03:46,037 - INFO - Starting to scrape category 37
+2025-09-01 13:03:47,039 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 37}
+2025-09-01 13:03:47,721 - INFO - Found 121 books on page 1 of category 37
+2025-09-01 13:03:47,721 - INFO - No more pages available for category 37
+2025-09-01 13:03:47,722 - INFO - Total books found for category 37: 121
+2025-09-01 13:03:47,736 - INFO - Saved 121 books to justbooks_complete_scraping_20250901_125803\category_37_Toddlers.csv
+2025-09-01 13:03:49,738 - INFO - Scraping 33/36: Comics (ID: 39)
+2025-09-01 13:03:49,738 - INFO - Starting to scrape category 39
+2025-09-01 13:03:50,739 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 39}
+2025-09-01 13:03:50,955 - INFO - Found 300 books on page 1 of category 39
+2025-09-01 13:03:51,956 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 39}
+2025-09-01 13:03:52,171 - INFO - Found 300 books on page 2 of category 39
+2025-09-01 13:03:53,173 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 3, 'categories': 39}
+2025-09-01 13:03:53,262 - INFO - Found 79 books on page 3 of category 39
+2025-09-01 13:03:53,264 - INFO - No more pages available for category 39
+2025-09-01 13:03:53,264 - INFO - Total books found for category 39: 679
+2025-09-01 13:03:53,289 - INFO - Saved 679 books to justbooks_complete_scraping_20250901_125803\category_39_Comics.csv
+2025-09-01 13:03:55,289 - INFO - Scraping 34/36: Indian Writing (ID: 41)
+2025-09-01 13:03:55,289 - INFO - Starting to scrape category 41
+2025-09-01 13:03:56,291 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 41}
+2025-09-01 13:03:56,456 - INFO - Found 85 books on page 1 of category 41
+2025-09-01 13:03:56,457 - INFO - No more pages available for category 41
+2025-09-01 13:03:56,457 - INFO - Total books found for category 41: 85
+2025-09-01 13:03:56,480 - INFO - Saved 85 books to justbooks_complete_scraping_20250901_125803\category_41_Indian_Writing.csv
+2025-09-01 13:03:58,481 - INFO - Scraping 35/36: Popular Science (ID: 64)
+2025-09-01 13:03:58,481 - INFO - Starting to scrape category 64
+2025-09-01 13:03:59,483 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 64}
+2025-09-01 13:03:59,622 - INFO - Found 109 books on page 1 of category 64
+2025-09-01 13:03:59,623 - INFO - No more pages available for category 64
+2025-09-01 13:03:59,623 - INFO - Total books found for category 64: 109
+2025-09-01 13:03:59,645 - INFO - Saved 109 books to justbooks_complete_scraping_20250901_125803\category_64_Popular_Science.csv
+2025-09-01 13:04:01,646 - INFO - Scraping 36/36: Reference (ID: 65)
+2025-09-01 13:04:01,646 - INFO - Starting to scrape category 65
+2025-09-01 13:04:02,648 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 1, 'categories': 65}
+2025-09-01 13:04:02,871 - INFO - Found 300 books on page 1 of category 65
+2025-09-01 13:04:03,872 - INFO - Fetching: https://esapi.justbooks.in/getCategorywise with params: {'page': 2, 'categories': 65}
+2025-09-01 13:04:03,936 - INFO - Found 17 books on page 2 of category 65
+2025-09-01 13:04:03,937 - INFO - No more pages available for category 65
+2025-09-01 13:04:03,937 - INFO - Total books found for category 65: 317
+2025-09-01 13:04:03,976 - INFO - Saved 317 books to justbooks_complete_scraping_20250901_125803\category_65_Reference.csv
+2025-09-01 13:04:05,977 - INFO - === PHASE 3: SAVING COMPLETE DATASET ===
+2025-09-01 13:04:06,531 - INFO - Saved 25281 books to justbooks_complete_scraping_20250901_125803\ALL_JUSTBOOKS_COMPLETE_CATALOG.csv
+2025-09-01 13:04:07,587 - INFO - Saved 25281 books to justbooks_complete_scraping_20250901_125803\ALL_JUSTBOOKS_COMPLETE_CATALOG.json
+2025-09-01 13:04:07,638 - INFO - Statistics report saved to: justbooks_complete_scraping_20250901_125803\SCRAPING_STATISTICS_REPORT.json
+2025-09-01 13:04:07,639 - INFO - SCRAPING COMPLETE!
+2025-09-01 13:04:07,639 - INFO - Total books scraped: 25281
+2025-09-01 13:04:07,639 - INFO - Total categories scraped: 34
+2025-09-01 13:04:07,639 - INFO - All data saved in: justbooks_complete_scraping_20250901_125803

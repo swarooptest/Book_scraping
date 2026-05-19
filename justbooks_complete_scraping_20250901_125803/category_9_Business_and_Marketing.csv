@@ -1,0 +1,2 @@
+timestamp,source,title,author,book_id,rating,description,language,category_id,category_name,stock,times_rented,avg_reading_time,image_url,wishlist_available,primus,city_stock_info
+2025-09-01T13:01:54.808627,justbooks_api,"THE POWER IN A LINK: OPEN DOORS, CLOSE DEALS, AND CHANGE THE WAY YOU DO BUSINESS USING LINKEDIN",DAVE GOWEL,611976,0.0,,English,9,Business and Marketing,1,1,20,https://s3.ap-south-1.amazonaws.com/assets.jbclc.com/images/titles/611976.jpg,False,False,{'26': 1}

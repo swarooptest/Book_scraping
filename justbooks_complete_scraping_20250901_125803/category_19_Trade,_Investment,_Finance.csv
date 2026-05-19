@@ -1,0 +1,2 @@
+timestamp,source,title,author,book_id,rating,description,language,category_id,category_name,stock,times_rented,avg_reading_time,image_url,wishlist_available,primus,city_stock_info
+2025-09-01T13:02:31.086788,justbooks_api,THE JOY OF MONEY,MICHELLE DOUGHTY,6162,0.0,,English,19,"Trade, Investment, Finance",1,0,0,,False,False,{'26': 1}
